@@ -20,6 +20,8 @@ These three files contain all data for a sample run by IFCB 102 on March 14, 201
 
 To be easily accessible, all three files for each sample should be placed in the same directory, which is what IFCB does on its internal hard drive.
 
+Because each set of three data files is a "bin" of target and image data, `pyifcb` uses the term "bin" to refer to a file set.
+
 ## Targets and images
 
 Non-image data is tabular data where each row represents a _target_. Data for each target includes fluorescence and scattering measurements along with technical information such trigger number and image size. Not all targets are associated with an image, but each image is associated with a target. Targets are numbered consecutively in each file set starting with target number 1.
