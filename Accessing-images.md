@@ -1,0 +1,1 @@
+IFCB produces two-dimensional 8-bit grayscale images. These can be accessed using the `images` property of a sample bin.
