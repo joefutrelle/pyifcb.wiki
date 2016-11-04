@@ -22,6 +22,10 @@ temp = parse_hdr_file(PATHNAME)['temperature']
 
 A single function, `parse_adc_file`, can be used to parse ADC data. It can be given any argument that `pandas.read_csv` will accept (e.g., pathname, buffer) and returns a `pandas.DataFrame` containing ADC data.
 
+Constants identifying ADC columns are available in the `ifcb.data.adc.SCHEMA_VERSION_1` and `ifcb.data.adc.SCHEMA_VERSION_2` classes. Unless you are using data from older, pre-commercial instruments, you should use the constants in `SCHEMA_VERSION_2`.
+
+Column schema constants include names such as `ROI_X`, `TRIGGER`, and `START_BYTE`.
+
 ## `ifcb.data.roi`
 
 A single function, `read_image`, can be used to read an image from a ROI file. It requires four arguments:
