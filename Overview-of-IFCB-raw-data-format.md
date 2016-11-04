@@ -22,7 +22,7 @@ To be easily accessible, all three files for each sample should be placed in the
 
 ## Caveats
 
-Pre-commercial IFCBs have a different file naming convention. Here's an example filename for one of these older IFCBs:
+Older pre-commercial IFCBs have a different file naming convention. Here's an example filename for one of these older IFCBs:
 
 ```
 IFCB5_2016_032_012345.adc
