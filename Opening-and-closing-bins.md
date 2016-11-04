@@ -1,6 +1,6 @@
-Because IFCB data is stored in files, the files must be opened in order to read data from them, and then must be closed. This is typically done using a sample bin's context manager interface, which is invoked using the `with` statement. Reading data is then done within the code block under the `with` statement, and after that code block runs (or fails), `pyifcb` will close all open data files. In this example, a set of files is opened, the first image is read, and the files are closed.
+Because IFCB data is stored in files, the files must be opened in order to read data from them, and then must be closed. For reasons of efficiency, `pyifcb` does not load each sample bin's image data into memory upon opening the sample bin. Instead, image data is read from the file as it is requested. To manage opening and closing the ROI file containing image data, sample bins provide context manager support, which is invoked using the `with` statement. Reading image data is then done within the code block under the `with` statement, and after that code block runs (or fails), `pyifcb` will close all open data files. In this example, a set of files is opened, the first image is read, and the files are closed.
 
-```
+```python
 import ifcb
 
 PATHNAME = '/mnt/ifcb_data/D20170305T123456_IFCB107.adc'
@@ -12,7 +12,7 @@ with ifcb.open_raw(PATHNAME) as sample_bin:
 
 If the sample bin is returned from a `DataDirectory`, then you should still use the context manager:
 
-```
+```python
 data_dir = ifcb.DataDirectory('/mnt/ifcb_data')
 
 for sample_bin in data_dir:
@@ -20,4 +20,19 @@ for sample_bin in data_dir:
         first = sample_bin.keys()[0]
         image = sample_bin.images[first]
         ...
+```
+
+If you do not use the context manager, you can still access image data in exactly the same way, but `pyifcb` will open and close files as data is requested, opening and closing the ROI file many times if multiple images are accessed.
+
+## Reading all data at once
+
+If you want to access all data and images from a sample bin, and want to leave files open for the minimal amount of time, you can read all bin data into memory using the sample bin's `read` method. The method returns a new sample bin that holds all the metadata, ADC data, and image data in memory, without requiring any access to files. For example:
+
+```python
+with sample_bin:
+    all_data = sample_bin.read()
+# all files are closed now
+for roi_number in all_data.images:
+    image = all_data.images[roi_number]
+    ...
 ```
