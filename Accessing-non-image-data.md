@@ -16,9 +16,16 @@ adc = sample_bin.adc
 np.mean(adc[sample_bin.GRAB_TIME_END] - adc[sample_bin.GRAB_TIME_START])
 ```
 
+The ADC `DataFrame` is indexed by target number.
+
 ### Excluding targets with no associated image
 
-Not every target is associated with an image.
+Not every target is associated with an image. If you want to access a `DataFrame` that only includes targets with associated images, you can use the `images_adc` property of a sample bin. This example computes the average image area for a given sample bin:
+
+```python
+adc = sample_bin.images_adc
+average_area = np.sum(adc[sample_bin.ROI_WIDTH] * adc[sample_bin.ROI_HEIGHT] / len(adc))
+```
 
 ## Dict-like interface
 
