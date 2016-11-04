@@ -10,6 +10,15 @@ For aggregate operations, the most efficient way to use ADC data is using the `P
 ```python
 import numpy as np
 
-adc = sample_bin
-np.mean(adc[b.GRAB_TIME_END] - adc[b.GRAB_TIME_START])
+adc = sample_bin.adc
+np.mean(adc[sample_bin.GRAB_TIME_END] - adc[sample_bin.GRAB_TIME_START])
+```
+
+## Dict-like interface
+
+To access non-image data for a specific target, or to iterate over all targets, you can use a sample bin's dict-like interface. This example computes the area of target number 23 in a sample bin:
+
+```python
+target = sample_bin[23]
+area = target[sample_bin.ROI_HEIGHT] * target[sample_bin.ROI_WIDTH]
 ```
