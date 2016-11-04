@@ -16,6 +16,10 @@ adc = sample_bin.adc
 np.mean(adc[sample_bin.GRAB_TIME_END] - adc[sample_bin.GRAB_TIME_START])
 ```
 
+### Excluding targets with no associated image
+
+...
+
 ## Dict-like interface
 
 To access non-image data for a specific target, or to iterate over all targets, you can use a sample bin's dict-like interface. This example computes the area of target number 23 in a sample bin:
