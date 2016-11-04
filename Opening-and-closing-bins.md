@@ -31,10 +31,26 @@ If you want to access all data and images from a sample bin, and don't want to l
 ```python
 with sample_bin:
     all_data = sample_bin.read()
+
 # all files are closed now
+
 for roi_number in all_data.images:
     image = all_data.images[roi_number]
     ...
 ```
 
-Note that if you do this for large number of sample bins, you may run out of memory. Each sample bin may contain over 20MB of image data.
+Note that if you read a large number of sample bins in this way and retain references to all of them, you may run out of memory. Each sample bin may contain over 20MB of image data. If you read each sample bin once, process it, and move on to the next one, you will not have this problem.
+
+If you want to free up memory associated with a bin returned by `read`, you can use the `del` statement on it:
+
+```python
+with sample_bin:
+    all_data = sample_bin.read()
+
+# all files are closed now
+
+image = all_data.images[3]
+del all_data
+
+# 'image' still contains image data
+```
