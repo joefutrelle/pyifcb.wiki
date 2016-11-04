@@ -47,3 +47,16 @@ for sample_bin in data_dir:
     lid = sample_bin.lid
     print '%s has %d image(s)' % (lid, number_of_images)
 ```
+
+Note that if you are iterating over the bins in a data directory and want to access images from each bin, it is still best to use the context manager interface for each bin. For example, this computes the average image intensity for each image in all samples in a data directory:
+
+```python
+import numpy as np
+
+for sample_bin in data_dir:
+    lid = sample_bin.lid
+    with sample_bin:
+        for roi_number in sample_bin.images:
+            avg_intensity = np.mean(sample_bin.images[roi_number])
+            print '%s ROI #%d has average intensity %d' % (lid, roi_number, avg_intensity)
+```
