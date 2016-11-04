@@ -12,4 +12,5 @@
 
 For developers:
 
+* [[Classes]]
 * [[Low-level API]]
