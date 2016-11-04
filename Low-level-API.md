@@ -26,9 +26,11 @@ A single function, `parse_adc_file`, can be used to parse ADC data. It can be gi
 
 A single function, `read_image`, can be used to read an image from a ROI file. It requires four arguments:
 
-1. An open `.roi` file
-1. The byte offset
+1. An open `.roi` file or file-like object
+1. The byte offset into that file
 1. The ROI width
 1. The ROI height
 
-It returns a `numpy.array` with a dtype of `np.uint8` containing the image. The parameters are accessible from the ADC data in the `START_BYTE`, `ROI_WIDTH`, and `ROI_HEIGHT` columns.
+It returns a `numpy.array` with a dtype of `np.uint8` containing the image. The parameters are accessible from the ADC data in the `START_BYTE`, `ROI_WIDTH`, and `ROI_HEIGHT` columns from the appropriate schema.
+
+It is not recommended to use this function unless you are familiar with the way that ROI files are formatted. You should use `FilesetBin`'s `images` property instead.
