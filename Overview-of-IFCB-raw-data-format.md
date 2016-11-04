@@ -22,7 +22,7 @@ To be easily accessible, all three files for each sample should be placed in the
 
 ## Targets and images
 
-Non-image data is tabular data where each row represents a _target_. Data for each target includes fluorescence and scattering measurements along with technical information such trigger number and image size. Not all targets are associated with an image, but each image is associated with a target.
+Non-image data is tabular data where each row represents a _target_. Data for each target includes fluorescence and scattering measurements along with technical information such trigger number and image size. Not all targets are associated with an image, but each image is associated with a target. Targets are numbered consecutively in each file set starting with target number 1.
 
 ## Persistent identifiers (PIDs) and local identifiers (LIDs)
 
