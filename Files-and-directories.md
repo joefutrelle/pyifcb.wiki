@@ -4,7 +4,7 @@
 
 ## Accessing files
 
-If you know the pathname of a set of files (or one of them), you can access the data from the files using the `open_raw` function. For example:
+If you know the pathnames of a set of three raw data files (or the pathname of any one of them), you can access the data from the files using the `open_raw` function. For example:
 
 ```python
 import ifcb
