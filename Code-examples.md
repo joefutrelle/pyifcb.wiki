@@ -1,4 +1,5 @@
 * [[Overview of IFCB raw data format]]
+* [[Files and directories]]
 * [[Accessing images]]
 * [[Accessing non-image data]]
 * [[Accessing metadata]]
