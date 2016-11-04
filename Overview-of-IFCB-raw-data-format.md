@@ -1,4 +1,4 @@
-## Files and file naming
+## Files, filenames, and bins
 
 IFCB collects data for a sample and stores it in three files:
 
