@@ -21,6 +21,8 @@ with ifcb.open_raw(PATHNAME) as sample_bin:
     ...
 ```
 
+For more on how to use the context manager support, see [[Opening and closing bins]].
+
 ## Directory structure
 
 An IFCB dataset that includes many sample includes 3x that many files. It can become inconvenient to locate all of these files in the same directory, so `pyifcb` provides ways of accessing files from a single dataset even if they are organized into a directory hierarchy.
