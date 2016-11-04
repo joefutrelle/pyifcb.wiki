@@ -36,3 +36,5 @@ for roi_number in all_data.images:
     image = all_data.images[roi_number]
     ...
 ```
+
+Note that if you do this for large number of sample bins, you may run out of memory. Each sample bin may contain over 20MB of image data.
