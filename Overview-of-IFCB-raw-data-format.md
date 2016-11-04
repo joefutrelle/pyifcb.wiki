@@ -28,6 +28,6 @@ Older pre-commercial IFCBs have a different file naming convention. Here's an ex
 IFCB5_2016_032_012345.adc
 ```
 
-Which is the non-image data for a sample taken by IFCB 5 on February 1, 2016 at 01:23:45 UTC.
+This file would contain the non-image data for a sample taken by IFCB 5 on February 1, 2016 at 01:23:45 UTC.
 
 Also, in some cases the data for one sample will be split into two sets of three files, where the timestamp on the second file indicates when the split occurred rather than when the initial sample run started.
