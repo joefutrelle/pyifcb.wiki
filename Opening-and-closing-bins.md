@@ -26,7 +26,7 @@ If you do not use the context manager, you can still access image data in exactl
 
 ## Reading all data at once
 
-If you want to access all data and images from a sample bin, and want to leave files open for the minimal amount of time, you can read all bin data into memory using the sample bin's `read` method. The method returns a new sample bin that holds all the metadata, ADC data, and image data in memory, without requiring any access to files. For example:
+If you want to access all data and images from a sample bin, and don't want to leave any files open while you are doing that, you can read all bin data into memory using the sample bin's `read` method. The method returns a new sample bin that holds and provides access to all the metadata, ADC data, and image data, without requiring any additional file I/O. For example:
 
 ```python
 with sample_bin:
