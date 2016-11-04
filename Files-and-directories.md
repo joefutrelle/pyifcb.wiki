@@ -17,8 +17,6 @@ sample_bin = ifcb.open_raw(PATHNAME)
 `open_raw` also works as a context manager, which is the recommended way to use it if you are going to access image data.
 
 ```python
-import ifcb
-
 with ifcb.open_raw(PATHNAME) as sample_bin:
     ...
 ```
