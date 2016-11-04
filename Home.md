@@ -12,5 +12,5 @@
 
 For developers:
 
-* [[Classes]]
+* [[Classes and code organization]]
 * [[Low-level API]]
