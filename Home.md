@@ -8,3 +8,4 @@
 * [[Accessing non-image data]]
 * [[Accessing metadata]]
 * [[Opening and closing bins]]
+* [[Reading data from the IFCB dashboard]]
