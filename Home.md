@@ -7,3 +7,4 @@
 * [[Accessing images]]
 * [[Accessing non-image data]]
 * [[Accessing metadata]]
+* [[Opening and closing bins]]
