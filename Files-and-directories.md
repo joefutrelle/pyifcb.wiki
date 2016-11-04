@@ -4,6 +4,16 @@
 
 ## Accessing files
 
+If you know the pathname of a set of files (or one of them), you can access the data from the files using the `open_raw` function. For example:
+
+```python
+import ifcb
+
+PATHAME = '/mnt/ifcb/data/D20150101T123456_IFCB102.adc'
+
+sample_bin = ifcb.open_raw(PATHNAME)
+```
+
 ## Directory structure
 
 An IFCB dataset that includes many sample includes 3x that many files. It can become inconvenient to locate all of these files in the same directory, so `pyifcb` provides ways of accessing files from a single dataset even if they are organized into a directory hierarchy.
