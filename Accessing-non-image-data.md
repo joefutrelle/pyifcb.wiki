@@ -18,7 +18,7 @@ np.mean(adc[sample_bin.GRAB_TIME_END] - adc[sample_bin.GRAB_TIME_START])
 
 ### Excluding targets with no associated image
 
-...
+Not every target is associated with an image.
 
 ## Dict-like interface
 
