@@ -14,6 +14,15 @@ PATHAME = '/mnt/ifcb/data/D20150101T123456_IFCB102.adc'
 sample_bin = ifcb.open_raw(PATHNAME)
 ```
 
+`open_raw` also works as a context manager, which is the recommended way to use it if you are going to access image data.
+
+```python
+import ifcb
+
+with ifcb.open_raw(PATHNAME) as sample_bin:
+    ...
+```
+
 ## Directory structure
 
 An IFCB dataset that includes many sample includes 3x that many files. It can become inconvenient to locate all of these files in the same directory, so `pyifcb` provides ways of accessing files from a single dataset even if they are organized into a directory hierarchy.
