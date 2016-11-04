@@ -14,7 +14,7 @@ with ifcb.open_url(url) as sample_bin:
 
 ### Technical note
 
-`load_url` doesn't only work for files served by the IFCB data dashboard. In fact, if any set of three files is accessible from a web server where each file has the same URL prefix, `load_url` will work. For example, if an ADC file is accessible at this URL:
+`load_url` doesn't only work for files served by the IFCB data dashboard. In fact, if any set of three raw data files is accessible from a web server where each file has the same URL prefix, `load_url` will work. For example, if an ADC file is accessible at this URL:
 
 ```
 http://myserver.org/some/directory/D20160101T123456_IFCB102.adc
