@@ -26,6 +26,8 @@ Because each set of three data files is a "bin" of target and image data, `pyifc
 
 Non-image data is tabular data where each row represents a _target_. Data for each target includes fluorescence and scattering measurements along with technical information such trigger number and image size. Not all targets are associated with an image, but each image is associated with a target. Targets are numbered consecutively in each file set starting with target number 1.
 
+Images are not all the same size. Each image is a crop of a single video frame, and because it represents a _region of interest_ in the frame, IFCB images are referred to as "regions of interest" or "ROIs".
+
 ## Persistent identifiers (PIDs) and local identifiers (LIDs)
 
 Every set of raw data files conceptually has a _persistent identifier_, or PID. This identifier is derived from the filename, or in the case of web-accessible files, the URL. A PID typically includes the part of the raw data filenames that does not include the extension. For the example above, the PID is:
