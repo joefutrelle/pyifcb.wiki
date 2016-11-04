@@ -1,4 +1,6 @@
-Non-image data (a.k.a. ADC data) is accessible in two ways:
+Non-image data (a.k.a. ADC data) contains information about each target that includes fluorescence and scattering data as well as technical information such as image size and position. This information is organized into a tabular form. Column names are defined as constants on each sample bin, and can be accessed that way. For example, if a sample bin is stored in a variable called `b`, the ROI width column number is defined by the constant `b.ROI_WIDTH`.
+
+ADC data for each sample bin is accessible in two ways:
 
 1. As a `Pandas` `DataFrame`, and
 1. Using a sample bin's dict-like interface
