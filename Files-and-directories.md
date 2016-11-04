@@ -36,5 +36,7 @@ If you want to access all the file sets in a data directory, you can iterate ove
 
 ```python
 for sample_bin in data_dir:
-    # take some action here
+    number_of_images = len(sample_bin.images)
+    lid = sample_bin.lid
+    print '%s has %d image(s)' % (lid, number_of_images)
 ```
