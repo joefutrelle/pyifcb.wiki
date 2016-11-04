@@ -11,9 +11,23 @@ File names include the date and time that the sample was run, and the instrument
 Here's an example set of file names:
 
 ```
-D20150314T123456_IFCB102.hdr
-D20150314T123456_IFCB102.adc
-D20150314T123456_IFCB102.roi
+D20150314T203456_IFCB102.hdr
+D20150314T203456_IFCB102.adc
+D20150314T203456_IFCB102.roi
 ```
 
-These three files contain all data for a sample run on March 14, 2015 at 12:34:56, by IFCB 102. The `.hdr` file contains metadata, the `.adc` file contains non-image data, and the `.roi` file contains image data.
+These three files contain all data for a sample run by IFCB 102 on March 14, 2015 at 20:34:56 UTC. The `.hdr` file contains metadata, the `.adc` file contains non-image data, and the `.roi` file contains image data.
+
+To be easily accessible, all three files for each sample should be placed in the same directory, which is what IFCB does on its internal hard drive.
+
+## Caveats
+
+Pre-commercial IFCBs have a different file naming convention. Here's an example filename for one of these older IFCBs:
+
+```
+IFCB5_2016_032_012345.adc
+```
+
+Which is the non-image data for a sample taken by IFCB 5 on February 1, 2016 at 01:23:45 UTC.
+
+Also, in some cases the data for one sample will be split into two sets of three files, where the timestamp on the second file indicates when the split occurred rather than when the initial sample run started.
