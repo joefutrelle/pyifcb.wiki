@@ -20,9 +20,11 @@ These three files contain all data for a sample run by IFCB 102 on March 14, 201
 
 To be easily accessible, all three files for each sample should be placed in the same directory, which is what IFCB does on its internal hard drive.
 
-Because each set of three data files is a "bin" of target and image data, `pyifcb` uses the term "bin" to refer to a file set.
+### Terminology
 
-These data files are called "raw" data files because they contain the data collected by the instrument, rather than the results of processing that data in any way.
+These data files are called "raw" data because they contain the data collected by the instrument, rather than the results of processing that data in any way.
+
+Because each set of three data files is a "bin" of target and image data, `pyifcb` uses the term "bin" to refer to a file set.
 
 ## Targets and images
 
