@@ -22,6 +22,8 @@ To be easily accessible, all three files for each sample should be placed in the
 
 Because each set of three data files is a "bin" of target and image data, `pyifcb` uses the term "bin" to refer to a file set.
 
+These data files are called "raw" data files because they contain the data collected by the instrument, rather than the results of processing that data in any way.
+
 ## Targets and images
 
 Non-image data is tabular data where each row represents a _target_. Data for each target includes fluorescence and scattering measurements along with technical information such trigger number and image size. Not all targets are associated with an image, but each image is associated with a target. Targets are numbered consecutively in each file set starting with target number 1.
