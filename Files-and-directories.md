@@ -25,11 +25,11 @@ For more on how to use the context manager support, see [[Opening and closing bi
 
 ## Directory structure
 
-An IFCB dataset that includes many samples comprises a large number of files. It can become inconvenient to locate all of these files in the same directory, so `pyifcb` provides ways of accessing files from a set of sample bins even if the files are organized into a directory hierarchy.
+An IFCB data collection that includes many samples comprises a large number of files. It can become inconvenient to locate all of these files in the same directory, so `pyifcb` provides ways of accessing files from a set of sample bins even if the files are organized into a directory hierarchy.
 
 `pyifcb` assumes that directory hierarchies are organized based on date and time. The best practice is to use directory names that are prefixes of the filenames in them. For example, a directory called `D2016` should contain only data from 2016 (i.e., files whose names start `D2016`). Inside that directory there could be a directory called `D20161020` which would contain only data from October 20, 2016 (i.e., files whose names start `D20161020`). `pyifcb` does not require organization into this year/day organization--you could also organize files just by year, or by year/month/day, or even by year/month/day/hour.
 
-For small datasets, organizing files into directories is usually overkill.
+For small data collections, organizing files into directories is usually overkill.
 
 If you know the LID of a file set that is located in a directory structure, you can access it using `DataDirectory`:
 
