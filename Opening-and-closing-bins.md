@@ -6,7 +6,7 @@ import ifcb
 PATHNAME = '/mnt/ifcb_data/D20170305T123456_IFCB107.adc'
 
 with ifcb.open_raw(PATHNAME) as sample_bin:
-    first = sample_bin.keys()[0]
+    first = sample_bin.images.keys()[0]
     image = sample_bin.images[first]
 ```
 
