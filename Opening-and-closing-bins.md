@@ -17,7 +17,7 @@ data_dir = ifcb.DataDirectory('/mnt/ifcb_data')
 
 for sample_bin in data_dir:
     with sample_bin:
-        first = sample_bin.keys()[0]
+        first = sample_bin.images.keys()[0]
         image = sample_bin.images[first]
         ...
 ```
