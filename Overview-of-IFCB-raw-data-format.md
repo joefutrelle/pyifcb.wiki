@@ -40,7 +40,7 @@ Every set of raw data files conceptually has a _persistent identifier_, or PID. 
 D20150314T203456_IFCB102
 ```
 
-A PID in this form is also called a _local identifier_, or LID. For raw data access, the PID and LID are usually the same. For URL-based access, the LID excludes the part of the URL after the final slash and before the extension.
+A PID in this form is also called a _local identifier_, or LID. For raw data access, the PID and LID are usually the same. For URL-based access, the LID includes the part of the URL after the final slash and before the extension.
 
 ## Caveats
 
