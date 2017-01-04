@@ -10,11 +10,11 @@ with ifcb.open_url(url) as sample_bin:
     print '%s has %d image(s)' % (lid, len(sample_bin.images))
 ```
 
-`load_url` only provides a context manager interface, because it downloads all three raw data files into a temporary directory, which is deleted when the context manager exits. As with other sample bin implementations, you can use the `read` method to read all data from these files, exit the context manager, and then still access the data even though all the temporary files have been deleted.
+`open_url` only provides a context manager interface, because it downloads all three raw data files into a temporary directory, which is deleted when the context manager exits. As with other sample bin implementations, you can use the `read` method to read all data from these files, exit the context manager, and then still access the data even though all the temporary files have been deleted.
 
 ### Technical note
 
-`load_url` doesn't only work for files served by the IFCB data dashboard. In fact, if any set of three raw data files is accessible from a web server where each file has the same URL prefix, `load_url` will work. For example, if an ADC file is accessible at this URL:
+`open_url` doesn't only work for files served by the IFCB data dashboard. In fact, if any set of three raw data files is accessible from a web server where each file has the same URL prefix, `open_url` will work. For example, if an ADC file is accessible at this URL:
 
 ```
 http://myserver.org/some/directory/D20160101T123456_IFCB102.adc
