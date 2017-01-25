@@ -13,7 +13,8 @@ For aggregate operations, the most efficient way to use ADC data is using the `P
 import numpy as np
 
 adc = sample_bin.adc
-np.mean(adc[sample_bin.GRAB_TIME_END] - adc[sample_bin.GRAB_TIME_START])
+cols = sample_bin.schema
+np.mean(adc[cols.GRAB_TIME_END] - adc[cols.GRAB_TIME_START])
 ```
 
 The ADC `DataFrame` is indexed by target number.
@@ -24,7 +25,8 @@ Not every target is associated with an image. If you want to access a `DataFrame
 
 ```python
 adc = sample_bin.images_adc
-average_area = np.sum(adc[sample_bin.ROI_WIDTH] * adc[sample_bin.ROI_HEIGHT] / len(adc))
+cols = sample_bin.schema
+average_area = np.sum(adc[cols.ROI_WIDTH] * adc[cols.ROI_HEIGHT] / len(adc))
 ```
 
 ## Dict-like interface
@@ -33,5 +35,6 @@ To access non-image data for a specific target, or to iterate over all targets, 
 
 ```python
 target = sample_bin[23]
-area = target[sample_bin.ROI_HEIGHT] * target[sample_bin.ROI_WIDTH]
+cols = sample_bin.schema
+area = target[cols.ROI_HEIGHT] * target[cols.ROI_WIDTH]
 ```
