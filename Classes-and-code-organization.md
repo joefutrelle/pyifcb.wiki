@@ -24,4 +24,4 @@ Other bin classes and associated functions are provided for translating IFCB dat
 
 ## Top-level API
 
-Selected classes and functions from the `ifcb.data` package are exported to the top-level `ifcb` package. See `ifcb/__init__.py` for details.
+Selected classes and functions from the `ifcb.data` module are exported to the top-level `ifcb` module. See `ifcb/__init__.py` for details.
