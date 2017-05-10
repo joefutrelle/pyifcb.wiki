@@ -38,3 +38,7 @@ target = sample_bin[23]
 cols = sample_bin.schema
 area = target[cols.ROI_HEIGHT] * target[cols.ROI_WIDTH]
 ```
+
+## Empty bins
+
+IFCB sometimes generates empty bins (bins with no targets or images). These are valid data. In this case the bin and its adc-related properties will be zero-length. In cases where this might cause unexpected behavior, it is the responsibility of the caller to check for an empty bin.
