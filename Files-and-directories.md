@@ -47,7 +47,7 @@ If you want to access all the file sets in a data directory, you can iterate ove
 for sample_bin in data_dir:
     number_of_images = len(sample_bin.images)
     lid = sample_bin.lid
-    print '%s has %d image(s)' % (lid, number_of_images)
+    print('{} has {} image(s)'.format(lid, number_of_images))
 ```
 
 Note that if you are iterating over the bins in a data directory and want to access images from each bin, it is still best to use the context manager interface for each bin. For example, this computes the average image intensity for each image in all samples in a data directory:
@@ -60,5 +60,5 @@ for sample_bin in data_dir:
     with sample_bin:
         for roi_number in sample_bin.images:
             avg_intensity = np.mean(sample_bin.images[roi_number])
-            print '%s ROI #%d has average intensity %d' % (lid, roi_number, avg_intensity)
+            print('{} ROI #{} has average intensity {}'.format(lid, roi_number, avg_intensity))
 ```
