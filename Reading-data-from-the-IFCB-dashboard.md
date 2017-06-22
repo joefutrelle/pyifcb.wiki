@@ -7,7 +7,7 @@ url = 'http://ifcb-data.whoi.edu/IFCB101_BigelowJun2016/D20160709T210837_IFCB101
 
 with ifcb.open_url(url) as sample_bin:
     lid = sample_bin.lid
-    print '%s has %d image(s)' % (lid, len(sample_bin.images))
+    print('{} has {} image(s)'.format(lid, len(sample_bin.images)))
 ```
 
 `open_url` only provides a context manager interface, because it downloads all three raw data files into a temporary directory, which is deleted when the context manager exits. As with other sample bin implementations, you can use the `read` method to read all data from these files, exit the context manager, and then still access the data even though all the temporary files have been deleted.
