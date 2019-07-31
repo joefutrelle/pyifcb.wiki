@@ -29,4 +29,4 @@ http://myserver.org/some/directory/D20160101T123456_IFCB102.roi
 http://myserver.org/some/directory/D20160101T123456_IFCB102.hdr
 ```
 
-then the sample bin data can be accessed using `load_url` which can be given any one of those three URLs.
+then the sample bin data can be accessed using `open_url` which can be given any one of those three URLs.
