@@ -12,6 +12,8 @@ with ifcb.open_url(url) as sample_bin:
 
 `open_url` only provides a context manager interface, because it downloads all three raw data files into a temporary directory, which is deleted when the context manager exits. As with other sample bin implementations, you can use the `read` method to read all data from these files, exit the context manager, and then still access the data even though all the temporary files have been deleted.
 
+Downloading images can be slow. If you don't need the images you can pass `images=False` to `open_url`.
+
 ### Technical note
 
 `open_url` doesn't only work for files served by the IFCB data dashboard. In fact, if any set of three raw data files is accessible from a web server where each file has the same URL prefix, `open_url` will work. For example, if an ADC file is accessible at this URL:
